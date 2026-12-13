@@ -1,0 +1,25 @@
+body {
+  background: white;
+  color: black;
+  font-family: Arial, sans-serif;
+}
+
+#people-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.profile-card {
+  border: 1px solid black;
+  padding: 15px;
+}
+
+.email {
+  visibility: hidden;
+  overflow-wrap: anywhere;
+}
+
+.profile-card:hover .email {
+  visibility: visible;
+}
